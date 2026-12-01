@@ -59,6 +59,24 @@ Add the following to your `claude_desktop_config.json`:
 }
 ```
 
+### Docker
+
+The server is also published as a container image and listed on the [Official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.apiserpent/apiserpent-mcp`.
+
+```json
+{
+  "mcpServers": {
+    "apiserpent": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-e", "APISERPENT_API_KEY", "ghcr.io/apiserpent/apiserpent-mcp:1.0.1"],
+      "env": {
+        "APISERPENT_API_KEY": "your-api-key"
+      }
+    }
+  }
+}
+```
+
 ## License
 
 Released under the [MIT License](LICENSE).
