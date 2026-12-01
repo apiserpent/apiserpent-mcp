@@ -1,10 +1,42 @@
 {
   "name": "apiserpent-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "description": "MCP server that gives AI agents real-time Google search results through Serpent API (apiserpent.com).",
+  "mcpName": "io.github.apiserpent/apiserpent-mcp",
   "type": "module",
   "main": "index.js",
+  "bin": {
+    "apiserpent-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
   "scripts": {
     "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "serp",
+    "google-search",
+    "search-api",
+    "ai-agents",
+    "apiserpent"
+  ],
+  "homepage": "https://apiserpent.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apiserpent/apiserpent-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apiserpent/apiserpent-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
